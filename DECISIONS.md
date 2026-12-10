@@ -3,6 +3,11 @@
 本地 `AGENTS.md`（不入库）只放 Agent 工作流程；口径与规则见 [`CONVENTIONS.md`](CONVENTIONS.md)；本文件记录每条采用值的取舍（旧值 → 新值 → 依据 → 未采来源）。
 最权威的表述仍在 `scripts/build_adopted.py` 的 `decision_note` 和 `data/research/` 证据文件里；本文件是按时间的索引摘要。改数只能改 `build_adopted.py`，改完在这里同步记一笔。
 
+## 2026-12-10 · OpenCode Go Argon 与 Gemini API 路由复核（仅证据，未采用）
+
+- [12 月复核](docs/refresh-argon-2026-12-10.md)：旧 Argon 行仍对应已结束的 11 月促销。当前 Go/Go Plus 单模型月用量为 $15/$60，采用共享额度；Teams 每人 $20 为按官方规则推导，不是后台实测。
+- Google 公告的 12 月 15 日 Argon → Carbon 路由仅确认直连 Gemini API，不自动修改订阅行。当前发布快照、采用值和图表不变。
+
 ## 2026-11-14 · 第二轮：GOAT 月池及三模型额度修订（采用）
 
 - **GOAT**：官方 [定价页](https://commandcode.ai/pricing)、[GOAT Plan](https://commandcode.ai/docs/plans/goat)、[Pricing Limits](https://commandcode.ai/docs/resources/pricing-limits) 均列订阅 $10/月、最高共享月池 $100、5h $20、周 $50；每模型独立 cap，不叠加。旧共享月池 $70 改为 $100；`effective=min(100, model_allowance)`，仍按标准 97% cache/2.5% input/0.5% output 负载换算。
